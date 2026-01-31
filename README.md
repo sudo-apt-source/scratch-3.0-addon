@@ -1,0 +1,1 @@
+# scratch-3.0-addon
